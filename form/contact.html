@@ -1,0 +1,67 @@
+<!-- Dayanara Gutierrez Forms -->
+ <!Doctype Html>
+ <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device=width, initial scale=1">
+        <title> Contact Us </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container"> 
+            <header>
+                <img src="logo-1.jpg" alt="jccc logo">
+                <h2> Contact Us </h2>
+                <p> Welcome! Please complete the form below. Thank you! </p>
+                 </header>
+                <main>
+                    <form method="a secure method of transferring information" action="https://webdevbasics.net/scripts/demo.php">
+                        <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" name="firstname" maxlength="30" required>
+                        </div>
+
+                    
+                        <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" name="lastname" maxlength="30" required>
+                        </div>
+
+                        <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label> How would you prefer we contact you </label>
+
+                            <div class="contact-options">
+                            
+                            </div>
+
+                            <div class="radio-option">
+                                <input type="radio" id="contactemail" name="contactpreference"
+                            value="email" required>
+                            <label for="contactemail">Email</label>
+
+                            <input type="radio" id="contactphone" name="contactpreference"
+                            value="email" required>
+                            <label for="contactemail">Text</label>
+
+                            <input type="radio" id="contactemailorphone" name="contactpreference"
+                            value="email" required>
+                            <label for="contactemail">No preference</label>
+                            </div>
+
+                        </div>
+                        <button type="submit">submit</button>
+
+                    </form>
+        </div>
+                </main>
+                <footer>
+                    <p> Dayanara Gutierrez © 2026 </p>
+                </footer>
+    </body>
+
+ </html>
